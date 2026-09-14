@@ -13,9 +13,11 @@ This is a up to the date list of tools, and procedures on how to perform wireles
 - [Eap Hammer](https://github.com/s0lst1c3/eaphammer)
 - [Hostapa Mana](https://github.com/sensepost/hostapd-mana)
 - [WPA_Sycophant](https://github.com/sensepost/wpa_sycophant)
+- [Deauther](https://github.com/RMNO21/Deauther) - Automated shell script for 802.11 Wi-Fi beacon frame inspection and network security auditing on Linux.
 
 
 ## Hardware
+- [ESP32-Deauth](https://github.com/RMNO21/ESP32-Deauth) - Standalone ESP32 handheld firmware for 802.11 Wi-Fi deauthentication and network security testing with OLED & web portal.
 
 
 ## Techhniques
